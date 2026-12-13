@@ -12,6 +12,27 @@
 
 Tick what you want, such as a file type, a website or a date range, and Refine writes the search shortcuts for you. Presets, site groups and a cheat sheet of every shortcut are built in.
 
+### Building a search
+
+- **Every shortcut that still works:** Search words, exact phrases, any-of words, words to leave out, file types, websites and dates.
+- **34 file types:** The 15 most used on show, the rest one tap away, and a box for any other.
+- **Dates:** One-tap buttons for the past hour, day, week, month or year, or an exact From and To.
+- **Where the words appear:** Title, page text, web address, or links pointing to the page.
+
+### Results
+
+- **Kind of result:** Plain web links, images, news, videos, forums, books, shopping, maps, scholar, patents and jobs.
+- **Language and region:** Pages in a language, pages from a country, or searching as if from another country.
+- **Three engines:** Google, Bing and DuckDuckGo, and a note on any shortcut that may not work there.
+- **Five themes:** Graphite, Light, AMOLED, Ocean, or follow your phone.
+
+### Saving time
+
+- **Presets:** Save a search you run often and run it again with one tap. Presets can be searched, sorted, put in categories, edited or copied.
+- **Cheat sheet:** Every shortcut explained, in the app and on this site.
+- **Copy the search:** Use it on your laptop too.
+- **See it all, undo it all:** Review every active filter at a glance, reset one section, or undo the whole search in one go.
+
 ## Download the Refine APK
 
 - **Official download:** [torusapps.com/refine](https://torusapps.com/refine/), with the app's screens, release notes and privacy X-ray.
